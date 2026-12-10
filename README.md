@@ -9,6 +9,9 @@ Développé comme plugin compagnon de [Saito Navi](https://github.com/Lucas-tsl/
 📖 **[Documentation complète (captures d'écran + explications)](https://lucas-tsl.github.io/saito-faq/)**
 ([version Notion](https://rectangular-tiara-ce3.notion.site/Navi-FAQ-Documentation-3c61e90fa69a81df9caad08c42242bf7))
 
+📖 **Documentation, captures et essai en ligne : [lucas-troteseil.fr/saito/saito-faq](https://lucas-troteseil.fr/saito/saito-faq)**  
+📝 Article : [SEO technique WooCommerce : structure, balisage et maillage](https://lucas-troteseil.fr/blog/seo-technique-woocommerce)
+
 ## Pourquoi ce plugin
 
 Les plugins FAQ existants (ex. FAQ Magic) gèrent les articles, pages et
