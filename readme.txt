@@ -4,7 +4,7 @@ Tags: faq, woocommerce, schema, json-ld, accordion
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.0
+Stable tag: 0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -84,6 +84,14 @@ shortcode is placed in its content.
 
 == Changelog ==
 
+= 0.3.1 =
+* New look: the Saito icon and logo are now green.
+* The shared Saito menu lists Saito AI Disclosure.
+* The Tools page of the Saito menu (additional CSS and JavaScript) is removed,
+  following the WordPress.org guidelines. Saved CSS moves to the additional CSS
+  of WordPress; saved JavaScript is no longer added to the site and is shown in
+  an admin notice so that it can be copied elsewhere.
+
 = 0.3.0 =
 * New shared "Saito" admin menu, common to all Saito plugins: Saito FAQ now
   lives under Saito, next to a dashboard of the Saito plugins, a Tools
@@ -107,6 +115,9 @@ shortcode is placed in its content.
   accordion, keyboard navigation between tabs.
 
 == Upgrade Notice ==
+
+= 0.3.1 =
+The Tools page of the Saito menu is removed: saved CSS moves to the additional CSS of WordPress, saved JavaScript is no longer added to the site.
 
 = 0.3.0 =
 New shared "Saito" admin menu with a FAQ overview page. Nothing to change on upgrade.
