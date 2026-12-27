@@ -2,7 +2,7 @@
 Contributors: lucastsl
 Tags: faq, woocommerce, schema, json-ld, accordion
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.3.1
 License: GPLv2 or later
