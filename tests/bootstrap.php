@@ -52,5 +52,13 @@ if ( ! function_exists( 'add_filter' ) ) {
     }
 }
 
+if ( ! function_exists( 'determine_locale' ) ) {
+    // Langue choisie par les tests (voir I18nTest).
+    function determine_locale() {
+        return $GLOBALS['saito_faq_test_locale'] ?? 'fr_FR';
+    }
+}
+
+require_once __DIR__ . '/../includes/i18n.php';
 require_once __DIR__ . '/../includes/data.php';
 require_once __DIR__ . '/../includes/frontend.php';
