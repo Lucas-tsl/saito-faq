@@ -140,5 +140,6 @@ function saito_faq_dictionary_en() {
 		'Autres questions' => 'Other questions',
 		'Questions fréquentes' => 'Frequently asked questions',
 		'Fonctionnalités Navi' => 'Navi features',
+		'Questions/réponses sur les articles, pages, produits et catégories de produits (WooCommerce), avec schéma FAQPage (JSON-LD). Plugin compagnon de Saito Navi.' => 'Questions and answers on posts, pages, products and product categories (WooCommerce), with FAQPage schema (JSON-LD). Companion plugin to Saito Navi.',
 	);
 }
