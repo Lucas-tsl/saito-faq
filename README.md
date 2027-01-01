@@ -1,3 +1,5 @@
+![Saito FAQ](.wordpress-org/assets/banner-1544x500.png)
+
 # Saito FAQ
 
 Plugin WordPress/WooCommerce : questions/réponses sur les articles, pages,
