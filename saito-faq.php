@@ -53,6 +53,7 @@ function saito_faq_register_in_saito_hub( $plugins ) {
     return $plugins;
 }
 
+require_once SAITO_FAQ_DIR . 'includes/i18n.php';
 require_once SAITO_FAQ_DIR . 'includes/data.php';
 require_once SAITO_FAQ_DIR . 'includes/admin.php';
 require_once SAITO_FAQ_DIR . 'includes/admin-page.php';
