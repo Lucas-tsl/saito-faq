@@ -54,7 +54,9 @@ final class I18nTest extends TestCase {
     // Textes passés à __(), esc_html_e(), _n()... dans les fichiers du plugin.
     private function strings() {
         $functions = array( '__', '_e', 'esc_html__', 'esc_html_e', 'esc_attr__', 'esc_attr_e', '_n' );
-        $strings   = array();
+        // Description du plugin : WordPress la traduit sur la page Extensions.
+        preg_match( '/^[ *]*Description:\s*(.+?)\s*$/m', file_get_contents( dirname( __DIR__ ) . '/saito-faq.php' ), $header );
+        $strings = array( $header[1] );
         foreach ( array_merge( glob( dirname( __DIR__ ) . '/*.php' ), glob( dirname( __DIR__ ) . '/includes/*.php' ) ) as $file ) {
             $tokens = array();
             foreach ( token_get_all( file_get_contents( $file ) ) as $token ) {
