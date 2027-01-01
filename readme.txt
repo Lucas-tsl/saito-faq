@@ -4,7 +4,7 @@ Tags: faq, woocommerce, schema, json-ld, accordion
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -83,6 +83,9 @@ shortcode is placed in its content.
 2. FAQ accordion displayed on the front end (automatically becomes tabs when 2+ themes are used).
 
 == Changelog ==
+
+= 0.3.2 =
+* New Saito look: new logo, new menu icon, and green accents in the Saito dashboard.
 
 = 0.3.1 =
 * New look: the Saito icon and logo are now green.
