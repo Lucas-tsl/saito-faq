@@ -5,7 +5,7 @@ Tags: faq schema, faqpage, faq json-ld, faq accordion, product faq
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.5
+Stable tag: 0.3.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,10 @@ shortcode is placed in its content.
 2. FAQ accordion displayed on the front end (automatically becomes tabs when 2+ themes are used).
 
 == Changelog ==
+
+= 0.3.6 =
+* The texts of the plugin are now written in English, so that it can be translated into any language on translate.wordpress.org. French is still built in: nothing changes on a French site.
+* On sites in another language without a translation yet, texts now appear in English instead of French.
 
 = 0.3.5 =
 * New "Buy me a coffee" link next to the plugin on the Plugins screen, for those who want to support its development.

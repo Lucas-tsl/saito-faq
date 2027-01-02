@@ -27,7 +27,7 @@ function saito_faq_shortcode( $atts ) {
  */
 add_shortcode( 'saito_faq_all', 'saito_faq_all_shortcode' );
 function saito_faq_all_shortcode( $atts ) {
-    $atts = shortcode_atts( array( 'title' => __( 'Toutes les questions fréquentes', 'saito-faq' ) ), $atts, 'saito_faq_all' );
+    $atts = shortcode_atts( array( 'title' => __( 'All frequently asked questions', 'saito-faq' ) ), $atts, 'saito_faq_all' );
 
     $out = '';
     if ( '' !== $atts['title'] ) {
@@ -192,11 +192,11 @@ function saito_faq_render_tabbed_html( array $groups ) {
     } );
 
     $out  = '<div class="saito-faq-tabs">';
-    $out .= '<div class="saito-faq-tabs-nav" role="tablist" aria-label="' . esc_attr__( 'Catégories de questions', 'saito-faq' ) . '">';
+    $out .= '<div class="saito-faq-tabs-nav" role="tablist" aria-label="' . esc_attr__( 'Question categories', 'saito-faq' ) . '">';
     foreach ( $labels as $index => $label ) {
         $tab_id   = $uid . '-tab-' . $index;
         $panel_id = $uid . '-panel-' . $index;
-        $display  = ( '' !== $label ) ? $label : __( 'Autres questions', 'saito-faq' );
+        $display  = ( '' !== $label ) ? $label : __( 'Other questions', 'saito-faq' );
         $active   = ( 0 === $index );
         $out     .= '<button type="button" class="saito-faq-tab-btn' . ( $active ? ' active' : '' ) . '"'
             . ' id="' . esc_attr( $tab_id ) . '" role="tab"'
@@ -260,7 +260,7 @@ function saito_faq_term_archive_html() {
         return '';
     }
     saito_faq_term_archive_rendered( true );
-    return saito_faq_render_items_html( $items, __( 'Questions fréquentes', 'saito-faq' ) );
+    return saito_faq_render_items_html( $items, __( 'Frequently asked questions', 'saito-faq' ) );
 }
 
 /**
