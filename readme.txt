@@ -1,10 +1,11 @@
 === Saito FAQ ===
 Contributors: lucastsl
+Donate link: https://buymeacoffee.com/lucastsl
 Tags: faq schema, faqpage, faq json-ld, faq accordion, product faq
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.4
+Stable tag: 0.3.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,6 +87,9 @@ shortcode is placed in its content.
 2. FAQ accordion displayed on the front end (automatically becomes tabs when 2+ themes are used).
 
 == Changelog ==
+
+= 0.3.5 =
+* New "Buy me a coffee" link next to the plugin on the Plugins screen, for those who want to support its development.
 
 = 0.3.4 =
 * Plugin page: more precise tags and description, to make the plugin easier to find. No change in how it works.
