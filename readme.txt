@@ -1,10 +1,10 @@
 === Saito FAQ ===
 Contributors: lucastsl
-Tags: faq, woocommerce, schema, json-ld, accordion
+Tags: faq schema, faqpage, faq json-ld, faq accordion, product faq
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.3
+Stable tag: 0.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,9 @@ Saito FAQ adds questions/answers to posts, pages, **products, and
 WooCommerce product categories** — most existing FAQ plugins cover the
 first three content types but not categories, since there is no native
 post-meta equivalent for a taxonomy term.
+
+Use it for a product FAQ, a category FAQ or a simple FAQ accordion: each one
+comes with its FAQ schema (`FAQPage`, printed as FAQ JSON-LD).
 
 **Main features**
 
@@ -83,6 +86,9 @@ shortcode is placed in its content.
 2. FAQ accordion displayed on the front end (automatically becomes tabs when 2+ themes are used).
 
 == Changelog ==
+
+= 0.3.4 =
+* Plugin page: more precise tags and description, to make the plugin easier to find. No change in how it works.
 
 = 0.3.3 =
 * The plugin is now available in English: settings, shared Saito menu and visitor texts follow the language of the site. Nothing changes on a French site.
