@@ -67,7 +67,7 @@ function saito_panel_render( $post ) {
     }
     ?>
     <div class="saito-panel-tabs">
-        <div class="saito-panel-tabs-nav" role="tablist" aria-label="<?php esc_attr_e( 'Fonctionnalités Navi', 'saito-faq' ); ?>">
+        <div class="saito-panel-tabs-nav" role="tablist" aria-label="<?php esc_attr_e( 'Navi features', 'saito-faq' ); ?>">
             <?php
             $first = true;
             foreach ( $tabs as $id => $tab ) :

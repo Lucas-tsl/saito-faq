@@ -3,7 +3,7 @@
 use PHPUnit\Framework\TestCase;
 
 /**
- * Textes anglais (includes/i18n.php). includes/saito-hub/ est exclu : ses
+ * Textes français (includes/i18n.php). includes/saito-hub/ est exclu : ses
  * textes sont traduits et testés dans le dépôt saito-hub.
  */
 final class I18nTest extends TestCase {
@@ -12,8 +12,8 @@ final class I18nTest extends TestCase {
         unset( $GLOBALS['saito_faq_test_locale'] );
     }
 
-    public function test_every_string_has_an_english_translation() {
-        $dictionary = saito_faq_dictionary_en();
+    public function test_every_string_has_a_french_translation() {
+        $dictionary = saito_faq_dictionary_fr();
         $strings    = $this->strings();
         $this->assertGreaterThan( 50, count( $strings ) );
         $this->assertSame( array(), array_values( array_diff( $strings, array_keys( $dictionary ) ) ), 'Textes sans traduction' );
@@ -21,28 +21,33 @@ final class I18nTest extends TestCase {
     }
 
     public function test_translations_keep_the_placeholders() {
-        foreach ( saito_faq_dictionary_en() as $french => $english ) {
-            $this->assertSame( $this->placeholders( $french ), $this->placeholders( $english ), $french );
+        foreach ( saito_faq_dictionary_fr() as $english => $french ) {
+            $this->assertSame( $this->placeholders( $english ), $this->placeholders( $french ), $english );
         }
     }
 
-    public function test_translates_only_in_english_and_only_this_plugin() {
-        $this->assertSame( 'Modifier', saito_faq_translate( 'Modifier', 'Modifier', 'saito-faq' ) );
-        foreach ( array( 'en_US', 'en_GB' ) as $locale ) {
+    public function test_translates_only_in_french_and_only_this_plugin() {
+        foreach ( array( 'en_US', 'de_DE' ) as $locale ) {
             $GLOBALS['saito_faq_test_locale'] = $locale;
-            $this->assertSame( 'Edit', saito_faq_translate( 'Modifier', 'Modifier', 'saito-faq' ) );
+            $this->assertSame( 'Edit', saito_faq_translate( 'Edit', 'Edit', 'saito-faq' ) );
         }
-        $this->assertSame( 'Modifier', saito_faq_translate( 'Modifier', 'Modifier', 'autre-domaine' ) );
-        $this->assertSame( 'Change', saito_faq_translate( 'Change', 'Modifier', 'saito-faq' ) );
+        foreach ( array( 'fr_FR', 'fr_CA' ) as $locale ) {
+            $GLOBALS['saito_faq_test_locale'] = $locale;
+            $this->assertSame( 'Modifier', saito_faq_translate( 'Edit', 'Edit', 'saito-faq' ) );
+        }
+        $this->assertSame( 'Edit', saito_faq_translate( 'Edit', 'Edit', 'autre-domaine' ) );
+        $this->assertSame( 'Changer', saito_faq_translate( 'Changer', 'Edit', 'saito-faq' ) );
     }
 
     public function test_translates_plurals() {
-        $GLOBALS['saito_faq_test_locale'] = 'en_US';
+        $GLOBALS['saito_faq_test_locale'] = 'fr_FR';
 
-        $single = '%d destination ignorée (droits insuffisants).';
-        $plural = '%d destinations ignorées (droits insuffisants).';
-        $this->assertSame( '%d destination skipped (insufficient permissions).', saito_faq_translate_plural( $single, $single, $plural, 1, 'saito-faq' ) );
-        $this->assertSame( '%d destinations skipped (insufficient permissions).', saito_faq_translate_plural( $plural, $single, $plural, 2, 'saito-faq' ) );
+        $single = '%d destination skipped (insufficient permissions).';
+        $plural = '%d destinations skipped (insufficient permissions).';
+        // En français, 0 est au singulier, alors que WordPress renvoie le pluriel anglais.
+        $this->assertSame( '%d destination ignorée (droits insuffisants).', saito_faq_translate_plural( $plural, $single, $plural, 0, 'saito-faq' ) );
+        $this->assertSame( '%d destination ignorée (droits insuffisants).', saito_faq_translate_plural( $single, $single, $plural, 1, 'saito-faq' ) );
+        $this->assertSame( '%d destinations ignorées (droits insuffisants).', saito_faq_translate_plural( $plural, $single, $plural, 2, 'saito-faq' ) );
     }
 
     private function placeholders( $text ) {

@@ -73,16 +73,16 @@ function saito_faq_render_admin_page() {
     ?>
     <div class="wrap">
         <h1><?php esc_html_e( 'FAQ', 'saito-faq' ); ?></h1>
-        <p><?php esc_html_e( 'Les questions se saisissent directement sur chaque article, page, produit ou catégorie de produits, dans la boîte « FAQ » de l\'écran de modification.', 'saito-faq' ); ?></p>
+        <p><?php esc_html_e( 'Questions are entered directly on each post, page, product or product category, in the "FAQ" box on the edit screen.', 'saito-faq' ); ?></p>
 
-        <h2><?php esc_html_e( 'Contenus avec une FAQ', 'saito-faq' ); ?></h2>
+        <h2><?php esc_html_e( 'Content with an FAQ', 'saito-faq' ); ?></h2>
         <?php if ( empty( $rows ) ) : ?>
-            <p><?php esc_html_e( 'Aucune FAQ pour l\'instant.', 'saito-faq' ); ?></p>
+            <p><?php esc_html_e( 'No FAQs yet.', 'saito-faq' ); ?></p>
         <?php else : ?>
             <table class="widefat striped">
                 <thead>
                     <tr>
-                        <th><?php esc_html_e( 'Contenu', 'saito-faq' ); ?></th>
+                        <th><?php esc_html_e( 'Content', 'saito-faq' ); ?></th>
                         <th><?php esc_html_e( 'Type', 'saito-faq' ); ?></th>
                         <th><?php esc_html_e( 'Questions', 'saito-faq' ); ?></th>
                         <th><?php esc_html_e( 'Actions', 'saito-faq' ); ?></th>
@@ -96,10 +96,10 @@ function saito_faq_render_admin_page() {
                             <td><?php echo (int) $row['count']; ?></td>
                             <td>
                                 <?php if ( $row['edit'] ) : ?>
-                                    <a href="<?php echo esc_url( $row['edit'] ); ?>"><?php esc_html_e( 'Modifier', 'saito-faq' ); ?></a>
+                                    <a href="<?php echo esc_url( $row['edit'] ); ?>"><?php esc_html_e( 'Edit', 'saito-faq' ); ?></a>
                                 <?php endif; ?>
                                 <?php if ( $row['view'] ) : ?>
-                                    | <a href="<?php echo esc_url( $row['view'] ); ?>"><?php esc_html_e( 'Voir', 'saito-faq' ); ?></a>
+                                    | <a href="<?php echo esc_url( $row['view'] ); ?>"><?php esc_html_e( 'View', 'saito-faq' ); ?></a>
                                 <?php endif; ?>
                             </td>
                         </tr>
@@ -113,15 +113,15 @@ function saito_faq_render_admin_page() {
             <tbody>
                 <tr>
                     <td><code>[saito_faq]</code></td>
-                    <td><?php esc_html_e( 'FAQ du contenu affiché, à placer dans un article, une page ou une fiche produit. Option : title="Questions fréquentes".', 'saito-faq' ); ?></td>
+                    <td><?php esc_html_e( 'FAQ of the content being displayed, to place in a post, a page or a product page. Option: title="Frequently asked questions".', 'saito-faq' ); ?></td>
                 </tr>
                 <tr>
                     <td><code>[saito_faq_all]</code></td>
-                    <td><?php esc_html_e( 'Toutes les FAQ du site, groupées par contenu, pour une page « Questions fréquentes » centrale.', 'saito-faq' ); ?></td>
+                    <td><?php esc_html_e( 'All FAQs on the site, grouped by content, for a central "Frequently asked questions" page.', 'saito-faq' ); ?></td>
                 </tr>
             </tbody>
         </table>
-        <p class="description"><?php esc_html_e( 'Sur les catégories de produits, la FAQ s\'affiche automatiquement sous la description de la catégorie.', 'saito-faq' ); ?></p>
+        <p class="description"><?php esc_html_e( 'On product categories, the FAQ is displayed automatically below the category description.', 'saito-faq' ); ?></p>
     </div>
     <?php
 }
