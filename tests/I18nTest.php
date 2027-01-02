@@ -48,6 +48,13 @@ final class I18nTest extends TestCase {
         $this->assertSame( '%d destination ignorée (droits insuffisants).', saito_faq_translate_plural( $plural, $single, $plural, 0, 'saito-faq' ) );
         $this->assertSame( '%d destination ignorée (droits insuffisants).', saito_faq_translate_plural( $single, $single, $plural, 1, 'saito-faq' ) );
         $this->assertSame( '%d destinations ignorées (droits insuffisants).', saito_faq_translate_plural( $plural, $single, $plural, 2, 'saito-faq' ) );
+
+        // Hors du français, la forme choisie par WordPress ne change pas.
+        foreach ( array( 'en_US', 'de_DE' ) as $locale ) {
+            $GLOBALS['saito_faq_test_locale'] = $locale;
+            $this->assertSame( $plural, saito_faq_translate_plural( $plural, $single, $plural, 0, 'saito-faq' ) );
+            $this->assertSame( $single, saito_faq_translate_plural( $single, $single, $plural, 1, 'saito-faq' ) );
+        }
     }
 
     private function placeholders( $text ) {
